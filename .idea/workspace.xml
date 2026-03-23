@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="34e5b3e2-81c0-4598-8e83-0bdf8c2b15ce" name="Changes" comment="" />
+    <list default="true" id="34e5b3e2-81c0-4598-8e83-0bdf8c2b15ce" name="Changes" comment="I've lost count" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "NimriSchuin"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/NimriSchuin/count.git",
+    "accountId": "9adb9063-2def-4306-9a66-82f46bbf31be"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7
 }]]></component>
@@ -18,8 +33,12 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "git-widget-placeholder": "master",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -38,11 +57,59 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1774258959416</updated>
-      <workItem from="1774258962288" duration="2000" />
+      <workItem from="1774258962288" duration="709000" />
     </task>
+    <task id="LOCAL-00001" summary="I've lost count">
+      <option name="closed" value="true" />
+      <created>1774258987700</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774258987700</updated>
+    </task>
+    <task id="LOCAL-00002" summary="I've lost count">
+      <option name="closed" value="true" />
+      <created>1774259117090</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774259117090</updated>
+    </task>
+    <task id="LOCAL-00003" summary="I've lost count">
+      <option name="closed" value="true" />
+      <created>1774259170773</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1774259170773</updated>
+    </task>
+    <task id="LOCAL-00004" summary="I've lost count">
+      <option name="closed" value="true" />
+      <created>1774259211654</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1774259211654</updated>
+    </task>
+    <task id="LOCAL-00005" summary="I've lost count">
+      <option name="closed" value="true" />
+      <created>1774259234611</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1774259234611</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="I've lost count" />
+    <option name="LAST_COMMIT_MESSAGE" value="I've lost count" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PythonProject1$main.coverage" NAME="main Coverage Results" MODIFIED="1774259153853" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
